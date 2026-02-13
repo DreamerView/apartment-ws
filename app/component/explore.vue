@@ -1,0 +1,34 @@
+<template>
+    <div class="container mt-5">
+        <h1 class="display-5" style="font-weight: 400;">Explore Chicago</h1>
+        <div class="row mt-lg-5 mt-4 g-4">
+            <div class="col-lg-4 col-md-6" v-for="list in explore_list">
+                <div class="border rounded-4">
+                    <img loading="lazy" class="w-100 rounded-4" :src="`/img/${list.id}.png`" alt=""/>
+                    <div class="p-3">
+                        <h5>Presidential Towers</h5>
+                        <p>2 Bedroom Villa for Ront in Al Barsha, Studio, Al Barsha, Al Barsha.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h6 class="m-0 fw-bold">$9,575</h6>
+                            <button class="btn fw-bold btn-outline-dark rounded-4 border">View More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</template>
+
+<script setup>
+    const explore_list = [
+        {
+            id:"explore-1"
+        },
+        {
+            id:"explore-2"
+        },
+        {
+            id:"explore-3"
+        },
+    ]
+</script>
