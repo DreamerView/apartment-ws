@@ -1,5 +1,5 @@
 <template>
-    <footer class="container text-body bg-body p-md-5 px-4 py-5" data-bs-theme="dark" style="border-radius: 1rem 1rem 0 0;">
+    <footer class="container text-body bg-body p-md-5 px-4 py-5" data-aos="fade" data-bs-theme="dark" style="border-radius: 1rem 1rem 0 0;">
         <div class="row g-5">
             <div class="col-md-6 col-12">
                 <div class="d-flex flex-column gap-4 h-100 justify-content-between">

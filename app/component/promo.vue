@@ -1,13 +1,13 @@
 <template>
-    <div class="mt-4 px-sm-4 px-2 mx-auto" style="max-width:1500px;width:100%;">
+    <div data-aos="fade" data-aos-delay="450" class="mt-4 px-sm-4 px-2 mx-auto" style="max-width:1500px;width:100%;">
         <div class="bg w-100 rounded-4 p-md-5 p-4 d-flex align-items-center">
             <div class="row g-5 align-items-center justify-content-center h-100">
                 <div class="col-xl-6 col-lg-8">
                     <div class="d-flex flex-column gap-4 justify-content-center h-100">
-                        <p class="m-0 fw-bold">Welcome to Apartments</p>
-                        <h1 class="display-3 m-0" style="font-weight: 400; line-height: 1;">Discover Your New Home</h1>
-                        <p class="m-0">We make it simple and stress-free to browse, and fall in love with the perfect space designed around your life and your future</p>
-                        <div class="input-group  p-2 rounded-5 bg-body mb-3" style="max-width:500px;width:100%">
+                        <p data-aos="fade" data-aos-delay="300" class="m-0 fw-bold">Welcome to Apartments</p>
+                        <h1 data-aos="fade" data-aos-delay="600" class="display-3 m-0" style="font-weight: 400; line-height: 1;">Discover Your New Home</h1>
+                        <p data-aos="fade" data-aos-delay="900" class="m-0">We make it simple and stress-free to browse, and fall in love with the perfect space designed around your life and your future</p>
+                        <div data-aos="fade" data-aos-delay="1200" class="input-group  p-2 rounded-5 bg-body mb-3" style="max-width:500px;width:100%">
                             <input type="text" class="form-control border-0" placeholder="Chicago, IL" aria-label="Recipient’s username" aria-describedby="button-addon2">
                             <button class="btn rounded-5 py-2 px-3 btn-dark rounded-4 d-flex align-items-center gap-3" type="button" id="button-addon2">
                                 <span>Search</span>
@@ -20,7 +20,7 @@
                     </div>
                 </div>
                 <div class="col-xl-6 col-lg-4">
-                    <div class="d-flex w-100 h-100 justify-content-lg-end justify-content-center align-items-center">
+                    <div data-aos="fade" data-aos-delay="1500" class="d-flex w-100 h-100 justify-content-lg-end justify-content-center align-items-center">
                         <img loading="lazy" style="max-width:480px;width:100%;height:auto;aspect-ratio: 160/147;" src="/img/promo.png" alt=""/>
                     </div>
                 </div>

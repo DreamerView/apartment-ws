@@ -1,5 +1,5 @@
 <template>
-    <header class="container py-3">
+    <header class="container py-3" data-aos="fade" data-aos-delay="150">
         <div class="row align-items-center g-4">
             <div class="col-xl-2 col-6 order-xl-1 order-1">
                 <img src="/img/logo.png" loading="lazy" style="max-width:150px;width:100%;height:auto;aspect-ratio: 150/23;" alt=""/>

@@ -1,15 +1,15 @@
 <template>
-    <div class="container my-5 pt-5">
-        <h1 class="text-center mx-auto" style="max-width:600px;width:100%;font-weight: 400;">
+    <div class="container my-5 pt-5" data-aos="fade">
+        <h1 class="text-center mx-auto" data-aos="fade-up" data-aos-delay="150" style="max-width:600px;width:100%;font-weight: 400;">
             The Perfect Place to Manage Your Property
         </h1>
         <div class="row g-4 mt-5 h-100">
-            <div class="col-lg-6">
+            <div class="col-lg-6" data-aos="fade-right" data-aos-delay="300">
                 <div class="w-100 px-xl-5 px-lg-4 h-100 d-flex align-items-center">
                     <img loading="lazy" class="w-100 rounded-4 h-auto" style="aspect-ratio: 3/2;" src="/img/info-1.png" alt=""/>
                 </div>
             </div>
-            <div class="col-lg-6 order-lg-2 order-1">
+            <div class="col-lg-6 order-lg-2 order-1" data-aos="fade-left" data-aos-delay="450">
                 <div class="d-flex flex-column h-100 justify-content-center gap-4 px-xl-5 px-lg-4">
                     <h1 class="h3 m-0">Advertise Your Rental</h1>
                     <p class="m-0 fw-bold opacity-75">Reach 75+ Million Renters Actively Searching for Their Next Home</p>
@@ -21,7 +21,7 @@
             </div>
         </div>
         <div class="row g-4 mt-5 h-100">
-            <div class="col-lg-6">
+            <div class="col-lg-6" data-aos="fade-right">
                 <div class="d-flex flex-column h-100 justify-content-center gap-4 px-xl-5 px-lg-4">
                     <h1 class="h3 m-0">Lease 100% Online</h1>
                     <p class="m-0 fw-bold opacity-75">Simplify Your Rental Management with Our All-in-One Digital Platform</p>
@@ -31,7 +31,7 @@
                     </div>
                 </div>
             </div>
-            <div class="col-lg-6 order-lg-2 order-1">
+            <div class="col-lg-6 order-lg-2 order-1" data-aos="fade-left">
                 <div class="w-100 px-xl-5 px-lg-4 h-100 d-flex align-items-center">
                     <img style="aspect-ratio: 3/2;" loading="lazy" class="w-100 rounded-4 h-auto" src="/img/info-2.jpg" alt=""/>
                 </div>
