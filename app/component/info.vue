@@ -3,7 +3,7 @@
         <h1 class="text-center mx-auto" style="max-width:600px;width:100%;font-weight: 400;">
             The Perfect Place to Manage Your Property
         </h1>
-        <div class="row g-5 mt-5 h-100">
+        <div class="row g-4 mt-5 h-100">
             <div class="col-lg-6">
                 <div class="w-100 px-xl-5 px-lg-4 h-100 d-flex align-items-center">
                     <img loading="lazy" class="w-100 rounded-4 h-auto" style="aspect-ratio: 3/2;" src="/img/info-1.png" alt=""/>
@@ -20,7 +20,7 @@
                 </div>
             </div>
         </div>
-        <div class="row g-5 mt-5 h-100">
+        <div class="row g-4 mt-5 h-100">
             <div class="col-lg-6">
                 <div class="d-flex flex-column h-100 justify-content-center gap-4 px-xl-5 px-lg-4">
                     <h1 class="h3 m-0">Lease 100% Online</h1>

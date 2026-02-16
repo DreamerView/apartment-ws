@@ -3,7 +3,7 @@
         <h1 class="text-center mx-auto" style="max-width:600px;width:100%;font-weight: 400;">
             Unmathed Access to the Widest Range of Rental Properties
         </h1>
-        <div class="row g-5 mt-5 h-100">
+        <div class="row g-4 mt-5 h-100">
             <div class="col-lg-6 order-lg-1 order-2">
                 <div class="d-flex flex-column gap-4 px-xl-5 px-lg-4">
                     <h1 class="h1 m-0" style="font-weight: 400;">Smart, Fast, Hassle-Free - The New Way to Rent.</h1>
