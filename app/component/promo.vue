@@ -21,7 +21,7 @@
                 </div>
                 <div class="col-xl-6 col-lg-4">
                     <div class="d-flex w-100 h-100 justify-content-lg-end justify-content-center align-items-center">
-                        <img style="max-width:480px;width:100%" src="/img/promo.png" alt=""/>
+                        <img loading="lazy" style="max-width:480px;width:100%;height:auto;aspect-ratio: 160/147;" src="/img/promo.png" alt=""/>
                     </div>
                 </div>
             </div>

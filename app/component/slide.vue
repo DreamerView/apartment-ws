@@ -16,7 +16,7 @@
             </div>
             <div class="col-lg-6 order-lg-2 order-1">
                 <div class="w-100 px-xl-5 px-lg-4 h-100 d-flex align-items-center">
-                    <img loading="lazy" class="w-100 rounded-4" src="/img/slide.jpg" alt=""/>
+                    <img loading="lazy" class="w-100 rounded-4 h-auto" style="aspect-ratio: 3/2;" src="/img/slide.jpg" alt=""/>
                 </div>
             </div>
         </div>

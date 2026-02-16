@@ -3,7 +3,7 @@
         <div class="row g-5">
             <div class="col-md-6 col-12">
                 <div class="d-flex flex-column gap-4 h-100 justify-content-between">
-                    <img src="/img/logo-light.png" style="max-width:250px;width:100%;" alt=""/>
+                    <img loading="lazy" src="/img/logo-light.png" style="max-width:250px;width:100%;height: auto;aspect-ratio: 50/7;" alt=""/>
                     <div class="d-flex gap-2">
                         <button class="btn p-0">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

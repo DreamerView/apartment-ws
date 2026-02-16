@@ -6,7 +6,7 @@
         <div class="row g-5 mt-5 h-100">
             <div class="col-lg-6">
                 <div class="w-100 px-xl-5 px-lg-4 h-100 d-flex align-items-center">
-                    <img loading="lazy" class="w-100 rounded-4" src="/img/info-1.png" alt=""/>
+                    <img loading="lazy" class="w-100 rounded-4 h-auto" style="aspect-ratio: 3/2;" src="/img/info-1.png" alt=""/>
                 </div>
             </div>
             <div class="col-lg-6 order-lg-2 order-1">
@@ -33,7 +33,7 @@
             </div>
             <div class="col-lg-6 order-lg-2 order-1">
                 <div class="w-100 px-xl-5 px-lg-4 h-100 d-flex align-items-center">
-                    <img loading="lazy" class="w-100 rounded-4" src="/img/info-2.jpg" alt=""/>
+                    <img style="aspect-ratio: 3/2;" loading="lazy" class="w-100 rounded-4 h-auto" src="/img/info-2.jpg" alt=""/>
                 </div>
             </div>
         </div>

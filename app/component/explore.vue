@@ -4,7 +4,9 @@
         <div class="row mt-lg-5 mt-4 g-4">
             <div class="col-lg-4 col-md-6" v-for="list in explore_list">
                 <div class="border rounded-4">
-                    <img loading="lazy" class="w-100 rounded-4" :src="`/img/${list.id}.png`" alt=""/>
+                    <div class="p-3">
+                        <img loading="lazy" class="w-100 rounded-4 h-100" style="aspect-ratio: 3/2;" :src="`/img/${list.id}.png`" alt=""/>
+                    </div>
                     <div class="p-3">
                         <h5>Presidential Towers</h5>
                         <p>2 Bedroom Villa for Ront in Al Barsha, Studio, Al Barsha, Al Barsha.</p>
